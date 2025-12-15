@@ -1,0 +1,14 @@
+﻿  maincpp.cpp
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(79,9): warning C4099: 'Date': type name first seen using 'class' now seen using 'struct'
+      C:\Users\DELL\source\repos\chat14\maincpp.cpp(54,7):
+      see declaration of 'Date'
+  
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(88,10): warning C4099: 'Date': type name first seen using 'class' now seen using 'struct'
+      C:\Users\DELL\source\repos\chat14\maincpp.cpp(54,7):
+      see declaration of 'Date'
+  
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(449,14): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(621,13): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(626,15): warning C4566: character represented by universal-character-name '\u20A6' cannot be represented in the current code page (1252)
+C:\Users\DELL\source\repos\chat14\maincpp.cpp(704,14): warning C4553: '==': result of expression not used; did you intend '='?
+  chat14.vcxproj -> C:\Users\DELL\source\repos\chat14\x64\Debug\chat14.exe
